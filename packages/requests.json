@@ -441,7 +441,7 @@
         "url": ">=1.2.0",
         "json": ">=3.1.0"
       },
-      "changelog": "Millisecond timeouts: HttpClient(timeout_ms=) and total_timeout_ms (each wins over its seconds counterpart; Session takes timeout_ms). Reads are capped to the time left in ms, so the deadline fires at the requested instant instead of up to a second late. Uses the public tcp 2.2.0 and tls 1.12.0 setters. Additive. Thanks to winding-lines (#38)."
+      "changelog": "HTTP/2 downloads are about 2.5x faster: the client now advertises a 4 MiB receive window and credits data back in half-window steps (1 MiB: 405 to 1144 MB/s, 64 MiB: 442 to 1901 MB/s on a local server). No API change. Thanks to winding-lines (#35)."
     }
   ]
 }
