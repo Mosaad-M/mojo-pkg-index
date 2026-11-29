@@ -623,6 +623,20 @@
           "dep_constraints": {
             "tcp": ">=1.1.0"
           }
+        },
+        {
+          "version": "1.13.0",
+          "published_at": "2026-11-28",
+          "tarball_url": "https://github.com/Mosaad-M/tls/archive/refs/tags/v1.13.0.tar.gz",
+          "sha256": "feeee506a15fc468be316f309bf2b839e857f03f69bd814d52d471ed78ee66b6",
+          "mojo_requires": ">=1.2.0",
+          "deps": [
+            "tcp"
+          ],
+          "changelog": "try_recv, pending() and fd(): read from several connections on one thread. try_recv never waits for the network (an empty list means nothing yet), pending() reports buffered data that poll() cannot see. Additive.",
+          "dep_constraints": {
+            "tcp": ">=1.1.0"
+          }
         }
       ]
     },
