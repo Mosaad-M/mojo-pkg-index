@@ -239,6 +239,15 @@
           "mojo_requires": ">=1.2.0",
           "deps": [],
           "changelog": "Faster recv_all for large bodies: it reserves room for its whole size limit (at most 128 MiB) once a body reaches 4 MiB instead of doubling its buffer. A 256 MiB body takes 1.6x to 2.0x less time and about half the memory. No API change; README rewritten."
+        },
+        {
+          "version": "2.2.2",
+          "published_at": "2026-11-29",
+          "tarball_url": "https://github.com/Mosaad-M/tcp/archive/refs/tags/v2.2.2.tar.gz",
+          "sha256": "21fbb0d100fde75b814eda47360b18b5bb68ce5ae4c4ad69f34eac883c10522d",
+          "mojo_requires": ">=1.2.0",
+          "deps": [],
+          "changelog": "Fixes recv_bytes(max_bytes > 4096) returning the first 8 bytes of a short read as zeros (since 2.2.0): the right-sized copy read the original list after Mojo had freed it. No API change."
         }
       ]
     },
