@@ -1093,6 +1093,26 @@
             "json": ">=3.1.0"
           },
           "changelog": "HTTP/2 downloads are about 2.5x faster: the client now advertises a 4 MiB receive window and credits data back in half-window steps (1 MiB: 405 to 1144 MB/s, 64 MiB: 442 to 1901 MB/s on a local server). No API change. Thanks to winding-lines (#35)."
+        },
+        {
+          "version": "1.15.0",
+          "published_at": "2026-11-29",
+          "tarball_url": "https://github.com/Mosaad-M/requests/archive/refs/tags/v1.15.0.tar.gz",
+          "sha256": "8dd3e9e53c750e7fda52ebd6cc4b68fb5c8f79c54c28376732bdf3f1c24e0470",
+          "mojo_requires": ">=1.2.0",
+          "deps": [
+            "tls",
+            "tcp",
+            "url",
+            "json"
+          ],
+          "dep_constraints": {
+            "tls": ">=1.13.0",
+            "tcp": ">=2.2.2",
+            "url": ">=1.2.0",
+            "json": ">=3.1.0"
+          },
+          "changelog": "request_many can run requests to an HTTP/1.1 host on several connections from one thread: client.max_connections_per_host (opt-in, default 1). For servers such as MinIO and S3 that never pick HTTP/2: 1 MiB ranges 680 to 1650 MB/s on a local MinIO. Needs tls >= 1.13.0 and tcp >= 2.2.2 (tcp 2.2.0 and 2.2.1 can zero the first 8 bytes of some plain-HTTP reads, which also affects 1.14.x)."
         }
       ]
     },
