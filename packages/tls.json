@@ -393,6 +393,20 @@
       "dep_constraints": {
         "tcp": ">=1.1.0"
       }
+    },
+    {
+      "version": "1.14.0",
+      "published_at": "2026-12-01",
+      "tarball_url": "https://github.com/Mosaad-M/tls/archive/refs/tags/v1.14.0.tar.gz",
+      "sha256": "dc88aa80036dd746d7b1753c2d2d34d2773148fc6ef0a5aaf401a52afbd554e5",
+      "mojo_requires": ">=1.2.0",
+      "deps": [
+        "tcp"
+      ],
+      "changelog": "ensure(n), buffered() and consume(n): read decrypted bytes in place, without the copy recv_exact makes. Additive.",
+      "dep_constraints": {
+        "tcp": ">=1.1.0"
+      }
     }
   ]
 }
