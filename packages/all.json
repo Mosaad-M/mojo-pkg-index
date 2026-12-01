@@ -1127,6 +1127,26 @@
             "json": ">=3.1.0"
           },
           "changelog": "request_many can run requests to an HTTP/1.1 host on several connections from one thread: client.max_connections_per_host (opt-in, default 1). For servers such as MinIO and S3 that never pick HTTP/2: 1 MiB ranges 680 to 1650 MB/s on a local MinIO. Needs tls >= 1.13.0 and tcp >= 2.2.2 (tcp 2.2.0 and 2.2.1 can zero the first 8 bytes of some plain-HTTP reads, which also affects 1.14.x)."
+        },
+        {
+          "version": "1.15.1",
+          "published_at": "2026-12-01",
+          "tarball_url": "https://github.com/Mosaad-M/requests/archive/refs/tags/v1.15.1.tar.gz",
+          "sha256": "93c92664c0efcb1928cef8354154047e78db2e83e68aa511c58f47e60d961d5d",
+          "mojo_requires": ">=1.2.0",
+          "deps": [
+            "tls",
+            "tcp",
+            "url",
+            "json"
+          ],
+          "dep_constraints": {
+            "tls": ">=1.14.0",
+            "tcp": ">=2.2.2",
+            "url": ">=1.2.0",
+            "json": ">=3.1.0"
+          },
+          "changelog": "HTTP/2 downloads use about 6% (Linux) to 12% (macOS) less CPU: DATA frames are read in place from the TLS buffer. No API change. Needs tls >= 1.14.0."
         }
       ]
     },
