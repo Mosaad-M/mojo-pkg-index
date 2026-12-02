@@ -220,6 +220,22 @@
         "tls": ">=1.11.0"
       },
       "changelog": "Requires tls >= 1.11.0 (ALPN result on TLS 1.2, SSL_CERT_FILE and distro CA bundle paths). No API or behavior change."
+    },
+    {
+      "version": "1.8.2",
+      "published_at": "2026-12-02",
+      "tarball_url": "https://github.com/Mosaad-M/pg/archive/refs/tags/v1.8.2.tar.gz",
+      "sha256": "b809d57e00e0f7ebc13901d1ddd8d177b2e095961218f8726344d1063cd46a03",
+      "mojo_requires": ">=1.2.0",
+      "deps": [
+        "tcp",
+        "tls"
+      ],
+      "dep_constraints": {
+        "tcp": ">=2.1.0",
+        "tls": ">=1.11.0"
+      },
+      "changelog": "Fixes sslmode=require and verify-full against a real PostgreSQL server: connect() now sends the SSLRequest before the TLS handshake (PostgreSQL 17 and later need it or ALPN postgresql). An N answer is an error, not a fall back to plain text."
     }
   ]
 }
