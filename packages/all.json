@@ -1147,6 +1147,26 @@
             "json": ">=3.1.0"
           },
           "changelog": "HTTP/2 downloads use about 6% (Linux) to 12% (macOS) less CPU: DATA frames are read in place from the TLS buffer. No API change. Needs tls >= 1.14.0."
+        },
+        {
+          "version": "1.15.2",
+          "published_at": "2026-12-08",
+          "tarball_url": "https://github.com/Mosaad-M/requests/archive/refs/tags/v1.15.2.tar.gz",
+          "sha256": "9f9423cf10d3e6e7b887913445df2b56c26a174c67b756ff3a34aefab68b567a",
+          "mojo_requires": ">=1.2.0",
+          "deps": [
+            "tls",
+            "tcp",
+            "url",
+            "json"
+          ],
+          "dep_constraints": {
+            "tls": ">=1.14.0",
+            "tcp": ">=2.2.2",
+            "url": ">=1.2.0",
+            "json": ">=3.1.0"
+          },
+          "changelog": "Bug fixes: every Set-Cookie header is stored (only the first was), Expires is honoured, cookies are keyed by name, domain and path (a cookie without Path gets the RFC default path), a // redirect Location goes to that host, and a caller's Content-Length no longer duplicates the client's own. No API change except HttpHeaders.get_all."
         }
       ]
     },
