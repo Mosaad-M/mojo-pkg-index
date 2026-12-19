@@ -73,6 +73,15 @@
       "mojo_requires": ">=1.2.0",
       "deps": [],
       "changelog": "Requires Mojo >= 1.2.0: std.hashlib renamed std.hash. Use 3.0.2 for Mojo 1.0/1.1."
+    },
+    {
+      "version": "3.1.1",
+      "published_at": "2026-12-19",
+      "tarball_url": "https://github.com/Mosaad-M/json/archive/refs/tags/v3.1.1.tar.gz",
+      "sha256": "8abbaee77265939b5a5b021e48a01df9b186ed7d26340bf257ba2c447922a465",
+      "mojo_requires": ">=1.2.0",
+      "deps": [],
+      "changelog": "Fixes for loops over arrays and objects on Mojo 1.3.0 (they read out of bounds). Also builds on 1.2.0. No API change."
     }
   ]
 }
