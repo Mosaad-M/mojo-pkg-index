@@ -14,7 +14,7 @@ The official package index for [mojo-pkg](https://github.com/Mosaad-M/mojo-pkg) 
 | [websocket](https://github.com/Mosaad-M/websocket) | Pure Mojo WebSocket client (RFC 6455) | 1.4.1 |
 | [pg](https://github.com/Mosaad-M/pg) | Pure Mojo PostgreSQL client | 1.8.2 |
 | [flatbuffers](https://github.com/Mosaad-M/flatbuffers) | Pure Mojo FlatBuffers encoder/decoder | 1.2.0 |
-| [arrow](https://github.com/Mosaad-M/arrow) | Pure Mojo Apache Arrow IPC encoder/decoder | 2.2.0 |
+| [arrow](https://github.com/Mosaad-M/arrow) | Pure Mojo Apache Arrow IPC encoder/decoder | 2.2.1 |
 
 All packages above require `mojo >= 1.2.0` (stable) as of their latest listed version.
 
