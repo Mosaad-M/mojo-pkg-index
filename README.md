@@ -6,7 +6,7 @@ The official package index for [mojo-pkg](https://github.com/Mosaad-M/mojo-pkg) 
 
 | Package | Description | Version |
 |---------|-------------|---------|
-| [json](https://github.com/Mosaad-M/json) | Strict RFC 8259 JSON parser and serializer | 3.1.0 |
+| [json](https://github.com/Mosaad-M/json) | Strict RFC 8259 JSON parser and serializer | 3.1.1 |
 | [url](https://github.com/Mosaad-M/url) | Pure Mojo URL parser | 1.2.0 |
 | [tcp](https://github.com/Mosaad-M/tcp) | Pure Mojo TCP socket layer | 2.2.2 |
 | [tls](https://github.com/Mosaad-M/tls) | Pure Mojo TLS 1.3 + 1.2 client | 1.14.1 |
