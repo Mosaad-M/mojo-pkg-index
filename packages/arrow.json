@@ -135,6 +135,17 @@
         "flatbuffers"
       ],
       "changelog": "Requires Mojo >= 1.2.0 (builds on 1.2, deprecation warnings cleared). No API or behavior change."
+    },
+    {
+      "version": "2.2.1",
+      "published_at": "2026-12-19",
+      "tarball_url": "https://github.com/Mosaad-M/arrow/archive/refs/tags/v2.2.1.tar.gz",
+      "sha256": "d5d8a51850190af52b4b286ae83f29a5c2a8f82ad05f83ef8ddb0b21772c8dcd",
+      "mojo_requires": ">=1.2.0",
+      "deps": [
+        "flatbuffers"
+      ],
+      "changelog": "Builds on Mojo 1.2.0 and 1.3.0. No API change."
     }
   ]
 }
