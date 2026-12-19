@@ -407,6 +407,20 @@
       "dep_constraints": {
         "tcp": ">=1.1.0"
       }
+    },
+    {
+      "version": "1.14.1",
+      "published_at": "2026-12-19",
+      "tarball_url": "https://github.com/Mosaad-M/tls/archive/refs/tags/v1.14.1.tar.gz",
+      "sha256": "32b2e17480fcc7e093a64bc3bb35deb28ba730f3527c67701945f9fcfb588b1e",
+      "mojo_requires": ">=1.2.0",
+      "deps": [
+        "tcp"
+      ],
+      "changelog": "Builds on Mojo 1.2.0 and 1.3.0: buffered() no longer fails to compile on 1.3.0. No API change.",
+      "dep_constraints": {
+        "tcp": ">=1.1.0"
+      }
     }
   ]
 }
