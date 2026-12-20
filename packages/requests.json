@@ -502,6 +502,26 @@
         "json": ">=3.1.0"
       },
       "changelog": "Bug fixes: every Set-Cookie header is stored (only the first was), Expires is honoured, cookies are keyed by name, domain and path (a cookie without Path gets the RFC default path), a // redirect Location goes to that host, and a caller's Content-Length no longer duplicates the client's own. No API change except HttpHeaders.get_all."
+    },
+    {
+      "version": "1.15.3",
+      "published_at": "2026-12-20",
+      "tarball_url": "https://github.com/Mosaad-M/requests/archive/refs/tags/v1.15.3.tar.gz",
+      "sha256": "4bf6a73280da104b8482b7a9dfba4f9470dbfe887c74667754ee3aa783c02dd5",
+      "mojo_requires": ">=1.2.0",
+      "deps": [
+        "tls",
+        "tcp",
+        "url",
+        "json"
+      ],
+      "changelog": "No code change. Requires tls >= 1.14.1 and json >= 3.1.1, which build and iterate correctly on Mojo 1.3.0. Works on Mojo 1.2.0 and 1.3.0.",
+      "dep_constraints": {
+        "tls": ">=1.14.1",
+        "tcp": ">=2.2.2",
+        "url": ">=1.2.0",
+        "json": ">=3.1.1"
+      }
     }
   ]
 }
